@@ -1,5 +1,3 @@
-# Items
-
 ## Deer Spawn Egg
 _A [spawn egg](https://minecraft.wiki/w/Spawn_Egg) used to spawn deers directly_
 
