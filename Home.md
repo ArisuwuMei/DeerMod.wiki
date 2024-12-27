@@ -8,7 +8,7 @@ _A [spawn egg](https://minecraft.wiki/w/Spawn_Egg) used to spawn deers directly_
 <img src="https://github.com/user-attachments/assets/d05b96ae-49cc-4504-917b-9c74914709f2" width=300>
 
 **Ingredients:**
-- Deer Crackers
+- [Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki#deer-crackers)
 
 ## Deer Crackers
 _Deer Crackers are a food item obtained by crafting._
