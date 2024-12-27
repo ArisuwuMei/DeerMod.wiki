@@ -4,7 +4,7 @@ A [spawn egg](https://minecraft.wiki/w/Spawn_Egg) used to spawn [deers](https://
 
 | Crafting |
 |---|
-| <img src="https://github.com/user-attachments/assets/3378efa1-9180-44e3-bcb0-c373ba460673" width=300> |
+|<img src="https://github.com/user-attachments/assets/3378efa1-9180-44e3-bcb0-c373ba460673" width=300>|
 |**Ingredients**|
 |[Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki#deer-crackers)|
 |[Egg](https://minecraft.wiki/w/Egg)|
@@ -32,5 +32,16 @@ Deer crackers on a stick are an item that can be used to control saddled [deers]
 |[Fishing Rod](https://minecraft.wiki/w/Fishing_Rod)|
 |[Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki#deer-crackers)|
 
+## Antlers
+Antlers are a misc item that drops from [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
+
+They can be turn into bone meal.
+| Crafting |
+|---|
+|<img src="https://github.com/user-attachments/assets/379c455b-4dea-4633-83cd-fe91d5337b89" width=300>|
+
+
 ## Venison
 Venison is a food item that drops from [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
+
+It can be cooked like any other meat.
