@@ -1,5 +1,5 @@
 ## Deer Spawn Egg
-_A [spawn egg](https://minecraft.wiki/w/Spawn_Egg) used to spawn deers directly_
+A [spawn egg](https://minecraft.wiki/w/Spawn_Egg) used to spawn [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer) directly
 
 
 | Crafting |
@@ -10,10 +10,10 @@ _A [spawn egg](https://minecraft.wiki/w/Spawn_Egg) used to spawn deers directly_
 |[Egg](https://minecraft.wiki/w/Egg)|
 
 ## Deer Crackers
-_Deer Crackers are a food item obtained by crafting._
+Deer crackers are a food item obtained by crafting.
 
-_They can be eaten by the player and deers._
-_Eating Deer Crackers restore **2** hunger and **0.8** saturation._
+They can be eaten by the player and [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
+Eating deer crackers restore **2** hunger and **0.8** saturation.
 
 | Crafting |
 |---|
@@ -23,7 +23,7 @@ _Eating Deer Crackers restore **2** hunger and **0.8** saturation._
 |[String](https://minecraft.wiki/w/String)|
 
 ## Deer Crackers On A Stick
-_Deer crackers on a stick are an item that can be used to control saddled deers._
+Deer crackers on a stick are an item that can be used to control saddled [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
 
 | Crafting |
 |---|
@@ -32,3 +32,5 @@ _Deer crackers on a stick are an item that can be used to control saddled deers.
 |[Fishing Rod](https://minecraft.wiki/w/Fishing_Rod)|
 |[Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki#deer-crackers)|
 
+## Venison
+Venison is a food item that drops from [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
