@@ -7,7 +7,7 @@ A deer is a animal entity that supplies antlers and venison and is found in many
 ### Riding 
 It is possible to ride an adult deer by using a [saddle](https://minecraft.wiki/w/Saddle) on it. Saddled deers are controllable with [deer crakers on a stick](https://github.com/ArisuwuMei/DeerMod/wiki/Items#deer-crackers-on-a-stick).
 
-### Food eaten by deer
+### Food eaten by deers
 - [Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki/Items#deer-crackers)
 - Wheat
 - Sweet Berries
