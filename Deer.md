@@ -1,4 +1,3 @@
-# Deer
 A deer is a animal entity that supplies antlers and venison and is found in many of the grassy and forest biomes.
 |Deer|
 |---|
