@@ -1,1 +1,4 @@
-Welcome to the DeerMod wiki!
+## Welcome to the DeerMod wiki!
+
+* [**Deer**](https://github.com/ArisuwuMei/DeerMod/wiki/Deer)
+* [**Items**]()
