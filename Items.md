@@ -30,7 +30,18 @@ Deer crackers on a stick are an item that can be used to control saddled [deers]
 |<img src="https://github.com/user-attachments/assets/7763cb21-91b0-4bbe-9952-c98db7c1d1bc" width=300>|
 |**Ingredients**|
 |[Fishing Rod](https://minecraft.wiki/w/Fishing_Rod)|
-|[Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki#deer-crackers)|
+|[Deer Crackers](https://github.com/ArisuwuMei/DeerMod/wiki/Items#deer-crackers)|
+
+
+## Deer Banner Pattern
+A [banner pattern](https://minecraft.wiki/w/Banner_Pattern) resembling a [deer](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
+
+| Crafting |
+|---|
+|<img src="https://github.com/user-attachments/assets/baa4bfb4-173f-4f5f-bcfb-a18b1be718e3" width=300>|
+|**Ingredients**|
+|[Antlers](https://github.com/ArisuwuMei/DeerMod/wiki/Items#antlers)|
+|[Paper](https://minecraft.wiki/w/Paper)|
 
 ## Antlers
 Antlers are a misc item that drops from [deers](https://github.com/ArisuwuMei/DeerMod/wiki/Deer).
