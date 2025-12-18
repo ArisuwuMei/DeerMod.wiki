@@ -25,7 +25,27 @@ It is possible to ride an adult deer by using a [saddle](https://minecraft.wiki/
 - Antlers (1)
 
 ## Spawning
-### Biomes
+Deers spawn in **forest** and **plains** biomes with different frequency.
+
+
+### After 0.5.0
+
+|         | Frequency | Groups |
+| ------- | -- | -- |
+| Forests | 14 | 2 - 6 |
+| Plains  | 4 | 1 - 2 |
+
+### 0.4.0 - 0.5.0
+
+|         | Frequency | Groups |
+| ------- | -- | -- |
+| Forests | 25 | 2 - 6 |
+| Plains  | 6 | 1 - 2 |
+
+### Pre 0.4.0
+Prior to the version **0.4.0**, deers could spawn in the all the biomes listed below with a frequency value of **50**.
+
+**Biomes**
 - Forest
 - Flower Forest
 - Birch Forest
